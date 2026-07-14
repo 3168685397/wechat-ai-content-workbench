@@ -23,5 +23,5 @@
 - 精修 Markdown：examples\drafts\A006-demo\article_refined.md
 - 微信 HTML：examples\drafts\A006-demo\article_refined.html
 - 排版预览 HTML：examples\drafts\A006-demo\article_layout_preview.html
-- 来源提纲：C:\Users\86177\Documents\Codex\2026-07-12\qin\github_publish\wechat-ai-content-workbench\data\content_outlines_daily_20260714.csv
+- 来源提纲：`data/content_outlines_daily_20260714.csv`
 - 文章ID：A006
