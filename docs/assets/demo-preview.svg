@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="780" viewBox="0 0 780 780">
+  <defs>
+    <style>
+      .bg { fill: #FBFCFA; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #243832; }
+      .sub { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #68756F; }
+      .small { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #68756F; }
+      .hero { font: 800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #243832; }
+      .accent { fill: #8E4A5B; }
+      .arrow { fill: none; stroke: #8AA99A; stroke-width: 2.4; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8AA99A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" class="bg"/>
+  
+    <text x="40" y="52" class="hero">Demo Article Preview</text>
+    <rect x="40" y="90" width="520" height="650" rx="22" fill="#FFFFFF" stroke="#DCE8E0" stroke-width="2"/>
+    <text x="76" y="145" class="title">50+穿半身裙，少碰这3种显老款</text>
+    <rect x="76" y="172" width="420" height="56" rx="10" fill="#FAFBF8" stroke="#DCE8E0"/>
+    <text x="96" y="204" class="sub">开头共鸣：不是不适合，而是细节选错了</text>
+    <rect x="76" y="255" width="430" height="64" rx="8" fill="#F1F7F3"/>
+    <text x="96" y="292" class="title">先看结论：半身裙想显贵，记住4句话</text>
+    <rect x="76" y="350" width="430" height="92" rx="10" fill="#FAFBF8" stroke="#DCE8E0"/>
+    <text x="96" y="384" class="title">配图位置</text>
+    <text x="96" y="414" class="sub">前后对比图：左边显拖沓，右边更利落</text>
+    <rect x="76" y="480" width="430" height="64" rx="8" fill="#F1F7F3"/>
+    <text x="96" y="518" class="title">01 裙长：别刚好卡在小腿最粗处</text>
+    <text x="76" y="590" class="sub">容易出错的地方 / 为什么错 / 更适合的改法</text>
+    <text x="76" y="632" class="sub">每个段落后接一张教学型配图</text>
+    <circle cx="650" cy="200" r="72" fill="#F1F7F3" stroke="#2F6B57" stroke-width="3"/>
+    <text x="604" y="194" class="title">1+7</text>
+    <text x="590" y="224" class="sub">teaching images</text>
+    <circle cx="650" cy="390" r="72" fill="#FFF7F8" stroke="#8E4A5B" stroke-width="3"/>
+    <text x="604" y="384" class="title">QA</text>
+    <text x="590" y="414" class="sub">before publish</text>
+    
+</svg>

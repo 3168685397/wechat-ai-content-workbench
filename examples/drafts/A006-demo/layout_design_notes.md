@@ -20,8 +20,8 @@
 
 ## 输出文件
 
-- 精修 Markdown：examples\drafts\A006-demo\article_refined.md
-- 微信 HTML：examples\drafts\A006-demo\article_refined.html
-- 排版预览 HTML：examples\drafts\A006-demo\article_layout_preview.html
+- 精修 Markdown：`examples/drafts/A006-demo/article_refined.md`
+- 微信 HTML：`examples/drafts/A006-demo/article_refined.html`
+- 排版预览 HTML：`examples/drafts/A006-demo/article_layout_preview.html`
 - 来源提纲：`data/content_outlines_daily_20260714.csv`
 - 文章ID：A006

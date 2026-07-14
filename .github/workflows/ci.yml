@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Static checks
+        run: |
+          python -m py_compile strategy_agent.py content_production_v1.py daily_quality_learning_v1.py daily_article_pipeline_v1.py layout_refiner_v1.py settings.py scripts/format_article.py scripts/generate_dashscope_images.py scripts/wechat_api_draft_upload.py
+          node --check scripts/daily_article_workbench_sync.mjs
+          node --check scripts/workbench_sync.mjs
+
+      - name: Public safety scan
+        run: python scripts/check_public_safety.py
+
+      - name: Demo smoke test
+        run: python demo.py --quiet

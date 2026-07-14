@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import subprocess
 import sys
@@ -169,6 +170,13 @@ def build_refined_article(outline):
 
 
 def build_layout_notes(record, refined_md, refined_html, outline_path):
+    def display_path(path):
+        path = Path(path)
+        try:
+            return path.relative_to(ROOT).as_posix()
+        except ValueError:
+            return path.as_posix()
+
     return "\n".join([
         "# 精修排版说明 V1",
         "",
@@ -192,10 +200,10 @@ def build_layout_notes(record, refined_md, refined_html, outline_path):
         "",
         "## 输出文件",
         "",
-        f"- 精修 Markdown：{refined_md}",
-        f"- 微信 HTML：{refined_html}",
-        f"- 排版预览 HTML：{record.get('files', {}).get('article_layout_preview', '')}",
-        f"- 来源提纲：{outline_path}",
+        f"- 精修 Markdown：`{display_path(refined_md)}`",
+        f"- 微信 HTML：`{display_path(refined_html)}`",
+        f"- 排版预览 HTML：`{display_path(record.get('files', {}).get('article_layout_preview', ''))}`",
+        f"- 来源提纲：`{display_path(outline_path)}`",
         f"- 文章ID：{record.get('article_id', '')}",
     ])
 
@@ -303,7 +311,7 @@ def main():
     record["layout_stage"] = "refined_layout_ready"
     record["format_theme"] = "senior-fashion"
     record["next_action"] = "人工确认标题、封面、正文精修稿和8张教学型配图，再进入公众号草稿箱"
-    record["layout_updated_at"] = datetime.now().isoformat(timespec="seconds")
+    record["layout_updated_at"] = os.getenv("WORKBENCH_FIXED_TIME") or datetime.now().isoformat(timespec="seconds")
 
     yaml_path = Path(files.get("article_yaml", draft_dir / "article.yaml"))
     update_yaml(yaml_path, refined_md, refined_html, preview_html, notes)

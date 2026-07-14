@@ -5,7 +5,9 @@
   "description": "AI-assisted WeChat Official Account content strategy, drafting, visual planning, and refined layout workflow.",
   "type": "module",
   "scripts": {
-    "check": "python -m py_compile strategy_agent.py content_production_v1.py daily_quality_learning_v1.py daily_article_pipeline_v1.py layout_refiner_v1.py && node --check scripts/daily_article_workbench_sync.mjs",
+    "check": "python -m py_compile strategy_agent.py content_production_v1.py daily_quality_learning_v1.py daily_article_pipeline_v1.py layout_refiner_v1.py settings.py scripts/format_article.py scripts/generate_dashscope_images.py scripts/wechat_api_draft_upload.py && node --check scripts/daily_article_workbench_sync.mjs && node --check scripts/workbench_sync.mjs && python scripts/check_public_safety.py",
+    "demo": "python demo.py",
+    "assets": "python scripts/generate_portfolio_assets.py",
     "format:demo": "python layout_refiner_v1.py"
   },
   "optionalDependencies": {

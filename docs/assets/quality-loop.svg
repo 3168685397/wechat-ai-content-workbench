@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <defs>
+    <style>
+      .bg { fill: #FBFCFA; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #243832; }
+      .sub { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #68756F; }
+      .small { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #68756F; }
+      .hero { font: 800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #243832; }
+      .accent { fill: #8E4A5B; }
+      .arrow { fill: none; stroke: #8AA99A; stroke-width: 2.4; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8AA99A"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" class="bg"/>
+  
+    <text x="40" y="52" class="hero">Closed-loop Content Operations</text>
+    
+    <rect x="60" y="125" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="78" y="155" class="title">Metrics</text>
+    <text x="78" y="181" class="sub">views / likes / shares / saves</text>
+    
+    <rect x="310" y="125" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="328" y="155" class="title">Diagnosis</text>
+    <text x="328" y="181" class="sub">title, cover, structure gaps</text>
+    
+    <rect x="560" y="125" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="578" y="155" class="title">Decision</text>
+    <text x="578" y="181" class="sub">replicate, rewrite, pause</text>
+    
+    <rect x="560" y="305" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="578" y="335" class="title">Next Topic</text>
+    <text x="578" y="361" class="sub">weekly content task card</text>
+    
+    <rect x="310" y="305" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="328" y="335" class="title">New Draft</text>
+    <text x="328" y="361" class="sub">title + outline + article</text>
+    
+    <rect x="60" y="305" width="190" height="92" rx="14" fill="#F8FBF8" stroke="#2F6B57" stroke-width="2"/>
+    <text x="78" y="335" class="title">Publish QA</text>
+    <text x="78" y="361" class="sub">human review gate</text>
+    <path d="M250 171 C 280 171, 280 171, 310 171" class="arrow"/><path d="M500 171 C 530 171, 530 171, 560 171" class="arrow"/><path d="M655 217 C 655 217, 655 305, 655 305" class="arrow"/><path d="M560 351 C 530 351, 530 351, 500 351" class="arrow"/><path d="M310 351 C 280 351, 280 351, 250 351" class="arrow"/><path d="M155 305 C 155 305, 155 217, 155 217" class="arrow"/>
+</svg>
