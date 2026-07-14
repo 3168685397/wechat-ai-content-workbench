@@ -1,0 +1,30 @@
+.env
+*.env
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+
+# Generated local runtime data
+data/*.db
+data/*backend_capture*
+data/*publish_page*
+data/*wechat*
+data/*media*
+data/visual_materials/
+reports/
+drafts/
+
+# Local workbooks and secrets
+*.xlsx
+*.xls
+*.key
+*.pem
+
+# Image assets may require separate license review
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+!docs/assets/*.png

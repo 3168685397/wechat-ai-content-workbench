@@ -1,0 +1,14 @@
+{
+  "name": "wechat-ai-content-workbench",
+  "version": "0.1.0",
+  "private": false,
+  "description": "AI-assisted WeChat Official Account content strategy, drafting, visual planning, and refined layout workflow.",
+  "type": "module",
+  "scripts": {
+    "check": "python -m py_compile strategy_agent.py content_production_v1.py daily_quality_learning_v1.py daily_article_pipeline_v1.py layout_refiner_v1.py && node --check scripts/daily_article_workbench_sync.mjs",
+    "format:demo": "python layout_refiner_v1.py"
+  },
+  "optionalDependencies": {
+    "@oai/artifact-tool": "latest"
+  }
+}

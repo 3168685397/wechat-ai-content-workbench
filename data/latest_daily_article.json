@@ -1,0 +1,22 @@
+{
+  "date": "2026-07-14",
+  "article_id": "A006",
+  "title": "50+穿半身裙，少碰这3种显老款，换成这4种更显贵",
+  "draft_dir": "examples/drafts/A006-demo",
+  "status": "demo_ready",
+  "stage": "精修排版稿+教学配图方案",
+  "used_model": "local_template",
+  "files": {
+    "article_refined": "examples\\drafts\\A006-demo\\article_refined.md",
+    "article_layout_preview": "examples\\drafts\\A006-demo\\article_layout_preview.html",
+    "visual_teaching_plan": "examples/drafts/A006-demo/visual_teaching_plan.md",
+    "layout_design_notes": "examples\\drafts\\A006-demo\\layout_design_notes.md",
+    "article_refined_html": "examples\\drafts\\A006-demo\\article_refined.html"
+  },
+  "visual_pack_status": "prompts_ready",
+  "visual_image_count_target": 8,
+  "next_action": "人工确认标题、封面、正文精修稿和8张教学型配图，再进入公众号草稿箱",
+  "layout_stage": "refined_layout_ready",
+  "format_theme": "senior-fashion",
+  "layout_updated_at": "2026-07-14T19:35:47"
+}
