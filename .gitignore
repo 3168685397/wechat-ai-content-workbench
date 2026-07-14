@@ -12,8 +12,8 @@ data/*publish_page*
 data/*wechat*
 data/*media*
 data/visual_materials/
-reports/
-drafts/
+/reports/
+/drafts/
 
 # Local workbooks and secrets
 *.xlsx

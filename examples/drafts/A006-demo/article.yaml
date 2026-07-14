@@ -1,0 +1,9 @@
+stage: "精修排版稿+教学配图方案"
+next_action: "人工确认标题、封面、正文精修稿和8张教学型配图，再进入公众号草稿箱"
+content_source: "article_refined.md"
+default_format_preset: [senior-fashion]
+refined_article_source: "examples/drafts/A006-demo/article_refined.md"
+refined_article_html: "examples/drafts/A006-demo/article_refined.html"
+article_layout_preview: "examples/drafts/A006-demo/article_layout_preview.html"
+layout_notes: "examples/drafts/A006-demo/layout_design_notes.md"
+layout_stage: "精修排版稿已生成，待人工配图确认"
